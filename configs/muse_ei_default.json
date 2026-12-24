@@ -1,0 +1,8 @@
+{
+  "model": "MUSE-EI",
+  "view_bits": [6551, 2048, 13402],
+  "latent": 3000,
+  "encoder_hidden": [3000, 3000, 3000, 3000],
+  "fusion_hidden": [6000],
+  "anchor_offset": 15
+}
