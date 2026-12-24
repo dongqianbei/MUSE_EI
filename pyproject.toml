@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "muse-ei-inference"
+version = "1.0.0"
+description = "MUSE-EI inference and retrieval release"
+requires-python = ">=3.8"
+dependencies = [
+  "numpy==1.24.3",
+  "torch==2.4.1",
+  "rdkit==2024.3.5",
+]
+
+[tool.setuptools.packages.find]
+include = ["muse_ei*"]

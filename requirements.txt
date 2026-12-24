@@ -1,0 +1,4 @@
+# Inference/retrieval stack (CPU or CUDA):
+numpy==1.24.3
+torch==2.4.1
+rdkit==2024.3.5
